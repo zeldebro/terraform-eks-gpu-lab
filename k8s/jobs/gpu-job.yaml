@@ -1,0 +1,35 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: gpu-short-job
+  namespace: default
+spec:
+  ttlSecondsAfterFinished: 600
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      nodeSelector:
+        role: gpu
+        accelerator: nvidia
+      tolerations:
+        - key: nvidia.com/gpu
+          operator: Exists
+          effect: NoSchedule
+      containers:
+        - name: gpu-short-job
+          image: nvidia/cuda:12.4.1-runtime-ubuntu22.04
+          command:
+            - /bin/bash
+            - -lc
+            - nvidia-smi && echo "run your short-lived training or inference here"
+          resources:
+            requests:
+              cpu: 500m
+              memory: 1Gi
+              nvidia.com/gpu: 1
+            limits:
+              cpu: 1
+              memory: 2Gi
+              nvidia.com/gpu: 1
+

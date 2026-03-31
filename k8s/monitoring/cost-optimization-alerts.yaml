@@ -1,0 +1,35 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: cost-optimization-alerts
+  namespace: monitoring
+  labels:
+    release: kube-prometheus-stack
+spec:
+  groups:
+    - name: cost-optimization.rules
+      rules:
+        - alert: IdleGpuDetected
+          expr: max_over_time(DCGM_FI_DEV_GPU_UTIL[30m]) < 5
+          for: 30m
+          labels:
+            severity: warning
+            cost: high
+          annotations:
+            summary: "GPU node appears idle"
+            description: "GPU utilization has stayed below 5% for 30 minutes. Consider scaling the GPU node group to zero."
+        - alert: UnusedRunningPod
+          expr: |
+            (
+              sum by (namespace, pod) (rate(container_cpu_usage_seconds_total{container!="",image!=""}[30m])) < 0.001
+            )
+            and on (namespace, pod)
+            max by (namespace, pod) (kube_pod_status_phase{phase="Running"} == 1)
+          for: 45m
+          labels:
+            severity: warning
+            cost: medium
+          annotations:
+            summary: "Running pod has near-zero CPU usage"
+            description: "Pod {{ $labels.namespace }}/{{ $labels.pod }} has been running with effectively no CPU usage for 45 minutes."
+

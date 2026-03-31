@@ -1,0 +1,31 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: cpu-ml-job
+  namespace: default
+spec:
+  ttlSecondsAfterFinished: 600
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      nodeSelector:
+        role: cpu
+      containers:
+        - name: cpu-ml-job
+          image: python:3.11-slim
+          command:
+            - python
+            - -c
+            - |
+              import math, time
+              total = sum(math.sqrt(i) for i in range(1, 500000))
+              print(f"cpu job finished: {total}")
+              time.sleep(5)
+          resources:
+            requests:
+              cpu: 250m
+              memory: 256Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi

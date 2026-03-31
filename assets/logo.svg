@@ -1,0 +1,71 @@
+<svg width="960" height="320" viewBox="0 0 960 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">NVIDIA GPU Infrastructure Lab Logo</title>
+  <desc id="desc">A colorful logo for an NVIDIA GPU infrastructure certification lab with cloud, Kubernetes, and GPU-inspired shapes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="64" y1="32" x2="320" y2="288" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="0.45" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="120" y1="170" x2="248" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#EF4444"/>
+    </linearGradient>
+    <linearGradient id="cube" x1="150" y1="76" x2="250" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34D399"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="400" height="340" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#0F172A" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="24" width="320" height="272" rx="40" fill="url(#bg)"/>
+  </g>
+
+  <g opacity="0.18">
+    <circle cx="301" cy="71" r="26" fill="white"/>
+    <circle cx="96" cy="248" r="34" fill="white"/>
+    <circle cx="325" cy="246" r="14" fill="white"/>
+  </g>
+
+  <g>
+    <path d="M118 111C118 94.9837 130.984 82 147 82C152.82 82 158.24 83.7153 162.782 86.6674C170.052 74.5864 183.277 66.5 198.39 66.5C221.148 66.5 239.895 84.3268 241.365 106.718C252.761 109.241 261 119.393 261 131.5C261 145.583 249.583 157 235.5 157H148C131.431 157 118 143.569 118 127V111Z" fill="white" fill-opacity="0.96"/>
+    <path d="M172 106L198 91L224 106V136L198 151L172 136V106Z" fill="url(#cube)"/>
+    <path d="M198 91V121L224 106" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M198 121L172 106" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M198 121V151" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g>
+    <rect x="118" y="178" width="160" height="72" rx="20" fill="url(#chip)"/>
+    <rect x="148" y="196" width="100" height="36" rx="10" fill="#0F172A" fill-opacity="0.2"/>
+    <circle cx="168" cy="214" r="8" fill="#FDE68A"/>
+    <circle cx="198" cy="214" r="8" fill="#86EFAC"/>
+    <circle cx="228" cy="214" r="8" fill="#93C5FD"/>
+    <path d="M112 191H98" stroke="#FDE68A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M112 214H88" stroke="#FDE68A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M112 237H98" stroke="#FDE68A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M298 191H284" stroke="#FDE68A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M308 214H284" stroke="#FDE68A" stroke-width="6" stroke-linecap="round"/>
+    <path d="M298 237H284" stroke="#FDE68A" stroke-width="6" stroke-linecap="round"/>
+    <text x="198" y="229" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="white">GPU</text>
+  </g>
+
+  <g>
+    <text x="410" y="112" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="900" fill="#0F172A">NVIDIA GPU</text>
+    <text x="410" y="174" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="900" fill="#2563EB">Infra Lab</text>
+    <text x="410" y="218" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600" fill="#475569">Certification lab for AI Infrastructure, EKS, Terraform, and GPU workloads</text>
+  </g>
+
+  <g>
+    <rect x="410" y="246" width="126" height="34" rx="17" fill="#EEF2FF"/>
+    <text x="473" y="268" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#4338CA">EKS</text>
+    <rect x="548" y="246" width="126" height="34" rx="17" fill="#ECFDF5"/>
+    <text x="611" y="268" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#047857">NVIDIA</text>
+    <rect x="686" y="246" width="174" height="34" rx="17" fill="#EFF6FF"/>
+    <text x="773" y="268" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#1D4ED8">Certification</text>
+  </g>
+</svg>
+

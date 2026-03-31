@@ -1,0 +1,36 @@
+# ─── Terraform ───────────────────────────────────────────────────────────────────
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Lock file is platform-specific (contains OS/arch hashes).
+# Each contributor regenerates it via: terraform init
+.terraform.lock.hcl
+
+# ─── Secrets — NEVER commit real credentials ────────────────────────────────────
+*.auto.tfvars
+# Uncomment the line below if you store secrets in terraform.tfvars:
+# terraform.tfvars
+
+# ─── OS ─────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── IDE ─────────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ─── Logs ────────────────────────────────────────────────────────────────────────
+*.log
